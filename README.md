@@ -101,5 +101,5 @@ Azimuth is positive to the robot's left, elevation positive up, 0 = straight ahe
 
 ## License
 
-Data: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Code: MIT.
+Data: CC-BY-4.0, see [LICENSE-DATA](LICENSE-DATA). Code: MIT, see [LICENSE](LICENSE).
 
